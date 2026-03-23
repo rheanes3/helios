@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+requests
+httpx
+pydantic
+pyyaml
+python-multipart
+sentence-transformers
+sqlite-vec

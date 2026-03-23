@@ -1,0 +1,10 @@
+{
+  "tool_id": "files_tool",
+  "name": "files",
+  "category": "retrieval",
+  "mode": "session",
+  "read_only": true,
+  "sensitive": false,
+  "allowed_roles": ["user", "moderator", "host"],
+  "handler_ref": "tool_handlers.files_tool"
+}

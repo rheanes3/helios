@@ -1,0 +1,35 @@
+[project]
+name = "helios"
+version = "1.0.0"
+description = "Helios local AI assistant platform with the Aster system agent"
+requires-python = ">=3.12"
+
+[tool.ruff]
+line-length = 140
+target-version = "py312"
+
+[tool.ruff.lint]
+select = [
+    "E",  # pycodestyle errors
+    "F",  # pyflakes
+    "I",  # import sorting
+    "B"   # bugbear (real bug patterns)
+]
+
+ignore = [
+    "E402",  # GTK requires gi.require_version before import
+    "B905"   # zip(..., strict=...) not required for this project
+]
+
+[tool.ruff.format]
+quote-style = "double"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+addopts = "-q"
+pythonpath = ["."]
+
+[project.scripts]
+helios-ui = "main:main"
+heliosctl = "heliosctl:main"

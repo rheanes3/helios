@@ -1,0 +1,12 @@
+{
+  "policy_id": "system_default",
+  "scope": "system",
+  "priority": 10,
+  "enabled": true,
+  "rules": {
+    "allow_sensitive_tool_requests": true,
+    "allow_ai_proactive_speaking": false,
+    "turn_mode": "free_chat",
+    "rag_enabled": true
+  }
+}

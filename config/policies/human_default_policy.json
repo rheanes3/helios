@@ -1,0 +1,9 @@
+{
+  "policy_id": "human_default_policy",
+  "scope": "identity",
+  "priority": 100,
+  "enabled": true,
+  "rules": {
+    "allow_role_self_accept": true
+  }
+}

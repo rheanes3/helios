@@ -1,0 +1,57 @@
+window {
+  background: #11151c;
+}
+
+headerbar {
+  background: #18202b;
+}
+
+.titlebar-actions {
+  padding: 6px 4px 2px 4px;
+}
+
+.titlebar-actions button,
+.titlebar-actions togglebutton {
+  background: #243244;
+  color: #e7eef8;
+}
+
+.status-label {
+  color: #b8c4d4;
+}
+
+.assistant-bubble {
+  background: #1d2835;
+  color: #edf3fb;
+}
+
+.user-bubble {
+  background: #2f4664;
+  color: #f6fbff;
+}
+
+.message-copy {
+  background: rgba(10, 14, 18, 0.72);
+  color: #f3f7fb;
+}
+
+.service-dot {
+  font-size: 14px;
+  padding: 0 2px;
+}
+
+.dot-online {
+  color: #35c759;
+}
+
+.dot-offline {
+  color: #ff453a;
+}
+
+scrolledwindow:disabled,
+box:disabled,
+entry:disabled,
+button:disabled,
+togglebutton:disabled {
+  opacity: 0.7;
+}

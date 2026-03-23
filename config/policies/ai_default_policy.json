@@ -1,0 +1,10 @@
+{
+  "policy_id": "ai_default_policy",
+  "scope": "identity",
+  "priority": 100,
+  "enabled": true,
+  "rules": {
+    "allow_ai_to_ai_invocation": false,
+    "allow_ai_proactive_speaking": false
+  }
+}
